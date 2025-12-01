@@ -1,0 +1,2 @@
+# tictok
+use C language
